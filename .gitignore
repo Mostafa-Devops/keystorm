@@ -1,0 +1,17 @@
+# Godot cache (rebuilt on import)
+.godot/
+/android/
+*.tmp
+
+# Intermediate Blender renders (rebuilt by tools/blender/*.py)
+art-src/renders/
+
+# Python
+__pycache__/
+*.pyc
+
+# Blender backup files
+*.blend1
+
+# Owner's reference images (kept locally, not published)
+art-assets/

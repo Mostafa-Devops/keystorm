@@ -1,0 +1,9 @@
+Keystorm - credits
+
+Art packs (optional, switch in Settings > Art):
+- art/kenney: "Space Shooter (Remastered)" by Kenney (www.kenney.nl), CC0 1.0
+- art/pixel:  "Pixel Shmup" by Kenney (www.kenney.nl), CC0 1.0
+  CC0 means no credit is required, but it is appreciated.
+
+Everything else (neon graphics, sound effects and music, code) is
+original to this project. The audio is synthesized by tools/make_audio.py.
